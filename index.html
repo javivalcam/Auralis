@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Plataforma de agentes de IA para centros de estética que atiende clientes por WhatsApp, valida tratamientos, gestiona pagos y agenda citas con criterio clínico y control total.">
+  <meta name="keywords"
+    content="IA estética, agentes inteligentes, WhatsApp automatización, centros de belleza, SaaS estética">
+  <title>BeautyAI - Plataforma de Agentes IA para Centros de Estética</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="navigation.css">
+  <link rel="stylesheet" href="sections.css">
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAVIGATION HEADER
+       ============================================ -->
+  <header id="header" class="header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="navbar-logo">
+          <a href="#hero">
+            <img src="assets/logo.png" alt="BeautyAI Logo" class="nav-logo-image">
+          </a>
+        </div>
+
+        <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <ul class="navbar-menu" id="navbar-menu">
+          <li><a href="#hero" class="nav-link">Inicio</a></li>
+          <li><a href="#problema" class="nav-link">Problema</a></li>
+          <li><a href="#solucion" class="nav-link">Solución</a></li>
+          <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+          <li><a href="#funcionalidades" class="nav-link">Funcionalidades</a></li>
+          <li><a href="#diferenciadores" class="nav-link">Diferenciadores</a></li>
+          <li><a href="#casos-uso" class="nav-link">Casos de uso</a></li>
+          <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+          <li><a href="#cta-final" class="nav-link nav-link-cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================
+       SECTION 1: HERO
+       ============================================ -->
+  <section id="hero" class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="badge animate-fade-in">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8 1L10.163 5.38L15 6.12L11.5 9.54L12.326 14.36L8 12.09L3.674 14.36L4.5 9.54L1 6.12L5.837 5.38L8 1Z"
+                fill="currentColor" />
+            </svg>
+            Plataforma SaaS Premium
+          </div>
+
+          <h1 class="hero-title animate-on-scroll">
+            Convierte conversaciones en citas pagadas, seguras y validadas con inteligencia artificial
+          </h1>
+
+          <p class="hero-subtitle animate-on-scroll">
+            Plataforma de agentes de IA para centros de estética que atiende clientes por WhatsApp, valida tratamientos,
+            gestiona pagos y agenda citas con criterio clínico y control total.
+          </p>
+
+          <div class="hero-cta animate-on-scroll">
+            <button class="btn btn-primary btn-lg" id="cta-demo-hero">
+              Solicitar demo
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.167 10h11.666M10 4.167L15.833 10 10 15.833" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="btn btn-secondary btn-lg" id="cta-how-it-works">
+              Ver cómo funciona
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 18.333a8.333 8.333 0 1 0 0-16.666 8.333 8.333 0 0 0 0 16.666z" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M8.333 10l2.5 2.5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-on-scroll">
+          <div class="hero-image-placeholder">
+            <img src="assets/hero-illustration.png" alt="Plataforma BeautyAI - IA + Especialistas Humanos"
+              id="hero-image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 2: PROBLEMA ACTUAL
+       ============================================ -->
+  <section id="problema" class="section section-problema">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Los desafíos que enfrentan los centros de estética hoy</h2>
+        <p class="section-subtitle">
+          La atención manual por WhatsApp genera pérdidas de conversión, riesgos clínicos y sobrecarga operativa
+        </p>
+      </div>
+
+      <div class="grid grid-3 problems-grid">
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 9v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Leads que desaparecen</h3>
+          <p class="card-description">
+            Clientes potenciales preguntan por WhatsApp fuera de horario y nunca reciben respuesta. Se pierden
+            oportunidades de venta cada día.
+          </p>
+        </div>
+
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9 11h6v6H9z" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </div>
+          <h3 class="card-title">Alto no-show sin pago previo</h3>
+          <p class="card-description">
+            Citas agendadas sin confirmación de pago resultan en espacios vacíos, pérdida de ingresos y desperdicio de
+            recursos.
+          </p>
+        </div>
+
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Riesgos clínicos sin validación</h3>
+          <p class="card-description">
+            Tratamientos aplicados sin verificar historial, fechas previas o contraindicaciones pueden generar
+            complicaciones y responsabilidad legal.
+          </p>
+        </div>
+
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Personal sobrecargado</h3>
+          <p class="card-description">
+            El equipo invierte horas respondiendo consultas repetitivas en WhatsApp, restando tiempo para atención de
+            calidad en el centro.
+          </p>
+        </div>
+
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9 12h6m-6 4h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Falta de control y trazabilidad</h3>
+          <p class="card-description">
+            Sin registro estructurado de conversaciones, historial de clientes y seguimiento de tratamientos, es
+            imposible escalar con calidad.
+          </p>
+        </div>
+
+        <div class="card card-problem animate-on-scroll">
+          <div class="problem-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Baja conversión de leads</h3>
+          <p class="card-description">
+            La mayoría de las consultas no se convierten en citas confirmadas por falta de seguimiento, respuesta tardía
+            o proceso manual ineficiente.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 3: LA SOLUCIÓN
+       ============================================ -->
+  <section id="solucion" class="section section-solution">
+    <div class="container">
+      <div class="solution-content">
+        <div class="solution-text">
+          <div class="badge">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8 1L10.163 5.38L15 6.12L11.5 9.54L12.326 14.36L8 12.09L3.674 14.36L4.5 9.54L1 6.12L5.837 5.38L8 1Z"
+                fill="currentColor" />
+            </svg>
+            La Solución
+          </div>
+
+          <h2 class="solution-title">
+            Una plataforma completa, no solo un chatbot
+          </h2>
+
+          <p class="solution-description">
+            BeautyAI es una <strong>plataforma SaaS de ventas, validación clínica y agendamiento inteligente</strong>
+            que combina inteligencia artificial con criterio humano especializado.
+          </p>
+
+          <div class="solution-features">
+            <div class="solution-feature">
+              <div class="feature-check">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h4>Agente de IA conversacional</h4>
+                <p>Atiende clientes 24/7 por WhatsApp con conversaciones naturales y contextuales</p>
+              </div>
+            </div>
+
+            <div class="solution-feature">
+              <div class="feature-check">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h4>Plataforma web administrativa</h4>
+                <p>Panel de control para especialistas que validan, aprueban y supervisan cada caso</p>
+              </div>
+            </div>
+
+            <div class="solution-feature">
+              <div class="feature-check">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h4>Flujo híbrido IA + humano</h4>
+                <p>La IA gestiona la conversación, el especialista valida el criterio clínico</p>
+              </div>
+            </div>
+
+            <div class="solution-feature">
+              <div class="feature-check">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h4>Integración con pagos y agenda</h4>
+                <p>Valida pagos automáticamente y agenda solo citas confirmadas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="solution-visual">
+          <div class="solution-image-placeholder">
+            <img src="assets/platform-overview.png" alt="Plataforma BeautyAI - Componentes" id="platform-image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 4: CÓMO FUNCIONA
+       ============================================ -->
+  <section id="como-funciona" class="section section-how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Cómo funciona el flujo completo</h2>
+        <p class="section-subtitle">
+          Un proceso inteligente que combina automatización con validación humana en cada paso crítico
+        </p>
+      </div>
+
+      <div class="workflow-steps">
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3 class="step-title">Cliente escribe por WhatsApp</h3>
+            <p class="step-description">
+              El cliente inicia una conversación en cualquier momento del día, incluso fuera de horario laboral.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3 class="step-title">El agente conversa y califica</h3>
+            <p class="step-description">
+              La IA entiende la necesidad, hace preguntas relevantes y califica automáticamente el lead según su
+              intención.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3 class="step-title">Valida historial y fechas</h3>
+            <p class="step-description">
+              Verifica si el cliente ha tenido tratamientos previos y si cumple con los tiempos mínimos requeridos entre
+              sesiones.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3 class="step-title">Solicita foto del rostro</h3>
+            <p class="step-description">
+              El agente pide al cliente que envíe una foto de su rostro para evaluación clínica profesional.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3 class="step-title">Especialista humano analiza</h3>
+            <p class="step-description">
+              La foto se envía a la plataforma web donde un especialista revisa, aprueba, rechaza o recomienda
+              alternativas.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h3 class="step-title">El agente recomienda</h3>
+            <p class="step-description">
+              Con base en la validación del especialista, la IA retoma la conversación y recomienda el tratamiento
+              adecuado.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h3 class="step-title">Se solicita pago</h3>
+            <p class="step-description">
+              El agente envía el link de pago y explica que la cita se confirma solo con pago previo.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">8</div>
+          <div class="step-content">
+            <h3 class="step-title">Se valida el pago</h3>
+            <p class="step-description">
+              La plataforma verifica automáticamente que el pago se haya completado antes de proceder.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-step animate-on-scroll">
+          <div class="step-number">9</div>
+          <div class="step-content">
+            <h3 class="step-title">Se agenda la cita</h3>
+            <p class="step-description">
+              Solo con pago confirmado, el agente agenda la cita en el sistema y envía confirmación al cliente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 5: FUNCIONALIDADES CLAVE
+       ============================================ -->
+  <section id="funcionalidades" class="section section-features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Funcionalidades que transforman tu operación</h2>
+        <p class="section-subtitle">
+          Tecnología diseñada específicamente para centros de estética que buscan escalar con seguridad
+        </p>
+      </div>
+
+      <div class="grid grid-4 features-grid">
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Atención automática 24/7</h3>
+          <p class="card-description">
+            Responde consultas en cualquier momento, sin importar la hora o el día, capturando leads que antes se
+            perdían.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Validación de elegibilidad</h3>
+          <p class="card-description">
+            Verifica automáticamente fechas de tratamientos previos y tiempos mínimos requeridos entre sesiones.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M4 16l4.586-4.586a2 2 0 0 1 2.828 0L16 16m-2-2l1.586-1.586a2 2 0 0 1 2.828 0L20 14m-6-6h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Análisis de imágenes</h3>
+          <p class="card-description">
+            Solicita y gestiona fotos del cliente, enviándolas a especialistas para aprobación clínica profesional.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Recomendación inteligente</h3>
+          <p class="card-description">
+            Sugiere tratamientos personalizados basados en necesidades del cliente y validación del especialista.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Agendamiento con pago</h3>
+          <p class="card-description">
+            Agenda citas únicamente cuando el pago ha sido confirmado, eliminando el no-show y asegurando ingresos.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Validación de pagos</h3>
+          <p class="card-description">
+            Integración automática con sistemas de pago para verificar transacciones antes de confirmar citas.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0 1 18 14.158V11a6.002 6.002 0 0 0-4-5.659V5a2 2 0 1 0-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 1 1-6 0v-1m6 0H9"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Seguimientos automáticos</h3>
+          <p class="card-description">
+            Envía recordatorios, confirmaciones y seguimientos post-tratamiento sin intervención manual.
+          </p>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M17 20h5v-2a3 3 0 0 0-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 0 1 5.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 0 1 9.288 0M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="card-title">Derivación inteligente</h3>
+          <p class="card-description">
+            Transfiere la conversación a un humano cuando detecta casos complejos o solicitudes especiales.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 6: DIFERENCIADORES
+       ============================================ -->
+  <section id="diferenciadores" class="section section-differentiators">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Más que un chatbot tradicional</h2>
+        <p class="section-subtitle">
+          Una plataforma completa diseñada para centros de estética que priorizan seguridad, conversión y experiencia
+          premium
+        </p>
+      </div>
+
+      <div class="differentiators-grid">
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">IA + Especialistas Humanos</h3>
+          <p class="diff-description">
+            Combina automatización inteligente con validación clínica profesional en cada caso sensible.
+          </p>
+        </div>
+
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">Menos riesgo, más conversión</h3>
+          <p class="diff-description">
+            Valida elegibilidad clínica antes de agendar, protegiendo al centro y al cliente.
+          </p>
+        </div>
+
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">Cero no-shows</h3>
+          <p class="diff-description">
+            Solo agenda citas con pago confirmado, garantizando ingresos y optimizando la agenda.
+          </p>
+        </div>
+
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">Experiencia premium</h3>
+          <p class="diff-description">
+            Conversaciones naturales y personalizadas que reflejan la calidad de tu marca.
+          </p>
+        </div>
+
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">Escalable y controlable</h3>
+          <p class="diff-description">
+            Plataforma web para supervisar, analizar y optimizar cada aspecto de la operación.
+          </p>
+        </div>
+
+        <div class="differentiator-card animate-on-scroll">
+          <div class="diff-label">BeautyAI</div>
+          <h3 class="diff-title">Diseñado para estética</h3>
+          <p class="diff-description">
+            No es un chatbot genérico adaptado, es una plataforma construida específicamente para tu industria.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 7: CASOS DE USO
+       ============================================ -->
+  <section id="casos-uso" class="section section-use-cases">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Casos de uso reales</h2>
+        <p class="section-subtitle">
+          Cómo BeautyAI resuelve escenarios cotidianos en tu centro de estética
+        </p>
+      </div>
+
+      <div class="use-cases-grid">
+        <div class="use-case-card animate-on-scroll">
+          <div class="use-case-number">01</div>
+          <h3 class="use-case-title">Cliente nuevo</h3>
+          <p class="use-case-description">
+            Una persona escribe a las 11 PM preguntando por tratamiento de botox. El agente responde inmediatamente,
+            califica el lead, solicita foto, el especialista valida que es candidato ideal, se envía link de pago y se
+            agenda para la semana siguiente.
+          </p>
+          <div class="use-case-result">
+            <strong>Resultado:</strong> Lead capturado fuera de horario, validado clínicamente y convertido en cita
+            pagada.
+          </div>
+        </div>
+
+        <div class="use-case-card animate-on-scroll">
+          <div class="use-case-number">02</div>
+          <h3 class="use-case-title">Cliente recurrente</h3>
+          <p class="use-case-description">
+            Cliente habitual quiere agendar su sesión mensual de limpieza facial. El agente verifica su historial,
+            confirma que han pasado los 30 días requeridos, ofrece horarios disponibles, valida el pago y agenda
+            automáticamente.
+          </p>
+          <div class="use-case-result">
+            <strong>Resultado:</strong> Proceso completamente automatizado sin intervención humana, cliente satisfecho.
+          </div>
+        </div>
+
+        <div class="use-case-card animate-on-scroll">
+          <div class="use-case-number">03</div>
+          <h3 class="use-case-title">Tratamiento sensible</h3>
+          <p class="use-case-description">
+            Cliente pregunta por peeling químico. El agente detecta que es un tratamiento que requiere validación
+            especial, solicita foto y datos médicos, el especialista revisa y recomienda empezar con un tratamiento más
+            suave. El agente comunica la recomendación profesional.
+          </p>
+          <div class="use-case-result">
+            <strong>Resultado:</strong> Riesgo clínico evitado, cliente recibe atención profesional y confía en el
+            centro.
+          </div>
+        </div>
+
+        <div class="use-case-card animate-on-scroll">
+          <div class="use-case-number">04</div>
+          <h3 class="use-case-title">Reprogramación</h3>
+          <p class="use-case-description">
+            Cliente con cita agendada necesita cambiar la fecha. El agente verifica su pago previo, ofrece nuevas
+            opciones de horario, actualiza la agenda y envía confirmación. Todo sin que el personal tenga que
+            intervenir.
+          </p>
+          <div class="use-case-result">
+            <strong>Resultado:</strong> Gestión eficiente sin sobrecarga del equipo, cliente atendido al instante.
+          </div>
+        </div>
+
+        <div class="use-case-card animate-on-scroll">
+          <div class="use-case-number">05</div>
+          <h3 class="use-case-title">Upselling inteligente</h3>
+          <p class="use-case-description">
+            Cliente agenda limpieza facial. El agente, conociendo su historial y preferencias, sugiere agregar un
+            tratamiento complementario de hidratación profunda con descuento especial. Cliente acepta, paga ambos y sale
+            encantado.
+          </p>
+          <div class="use-case-result">
+            <strong>Resultado:</strong> Incremento en ticket promedio con recomendaciones personalizadas y oportunas.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 8: BENEFICIOS / MÉTRICAS
+       ============================================ -->
+  <section id="beneficios" class="section section-benefits">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Resultados que transforman tu negocio</h2>
+        <p class="section-subtitle">
+          Impacto medible en conversión, eficiencia operativa y satisfacción del cliente
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">↑ 65%</div>
+          <h3 class="benefit-title">Conversión de leads</h3>
+          <p class="benefit-description">
+            Más consultas se convierten en citas confirmadas gracias a respuesta inmediata y seguimiento automatizado.
+          </p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">↓ 85%</div>
+          <h3 class="benefit-title">Reducción de no-shows</h3>
+          <p class="benefit-description">
+            Citas con pago previo garantizan asistencia y eliminan espacios vacíos en la agenda.
+          </p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">↑ 50%</div>
+          <h3 class="benefit-title">Citas confirmadas</h3>
+          <p class="benefit-description">
+            Mayor cantidad de citas agendadas con pago, optimizando la ocupación de la agenda.
+          </p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">↓ 70%</div>
+          <h3 class="benefit-title">Tiempo operativo</h3>
+          <p class="benefit-description">
+            El personal dedica menos tiempo a WhatsApp y más a atención de calidad en el centro.
+          </p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14.828 14.828a4 4 0 1 0-5.656-5.656 4 4 0 0 0 5.656 5.656z" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path
+                d="M14.828 14.828L21 21M10 3h4m-2 0v4m-6.586.586l2.828 2.828M3 10v4m0-2h4M7.414 16.586l2.828 2.828M10 21h4m-2 0v-4m6.586-.586l2.828-2.828M21 10v4m0-2h-4"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">↑ 40%</div>
+          <h3 class="benefit-title">Satisfacción del cliente</h3>
+          <p class="benefit-description">
+            Atención inmediata, proceso claro y validación profesional generan confianza y lealtad.
+          </p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll">
+          <div class="benefit-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path d="M17 5a7.5 7.5 0 0 1 0 14M7 5a7.5 7.5 0 0 0 0 14" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="benefit-metric">100%</div>
+          <h3 class="benefit-title">Trazabilidad</h3>
+          <p class="benefit-description">
+            Registro completo de conversaciones, validaciones y decisiones para control total.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 9: CTA FINAL
+       ============================================ -->
+  <section id="cta-final" class="section section-cta-final">
+    <div class="container">
+      <div class="cta-final-content">
+        <div class="cta-final-badge">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M10 1.667L12.575 6.892L18.333 7.708L14.167 11.783L15.15 17.517L10 14.817L4.85 17.517L5.833 11.783L1.667 7.708L7.425 6.892L10 1.667Z"
+              fill="currentColor" />
+          </svg>
+          Comienza hoy
+        </div>
+
+        <h2 class="cta-final-title">
+          Lleva tu centro de estética al siguiente nivel
+        </h2>
+
+        <p class="cta-final-description">
+          Únete a los centros de estética que ya están transformando consultas en citas pagadas con validación clínica y
+          control total.
+        </p>
+
+        <div class="cta-final-buttons">
+          <button class="btn btn-primary btn-lg" id="cta-demo-final">
+            Agendar demo
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.167 10h11.666M10 4.167L15.833 10 10 15.833" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button class="btn btn-secondary btn-lg" id="cta-contact-final">
+            Hablar con un especialista
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 6.667C2.5 5.747 3.247 5 4.167 5h11.666c.92 0 1.667.746 1.667 1.667v6.666c0 .92-.746 1.667-1.667 1.667H4.167c-.92 0-1.667-.746-1.667-1.667V6.667z"
+                stroke="currentColor" stroke-width="2" />
+              <path d="M2.5 6.667l7.5 5 7.5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 10: FOOTER
+       ============================================ -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3 class="footer-logo">BeautyAI</h3>
+          <p class="footer-tagline">
+            Inteligencia artificial con criterio humano para centros de estética
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4 class="footer-column-title">Producto</h4>
+            <ul class="footer-list">
+              <li><a href="#funcionalidades">Funcionalidades</a></li>
+              <li><a href="#como-funciona">Cómo funciona</a></li>
+              <li><a href="#beneficios">Beneficios</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-column-title">Empresa</h4>
+            <ul class="footer-list">
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+              <li><a href="#blog">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-column-title">Legal</h4>
+            <ul class="footer-list">
+              <li><a href="#privacidad">Política de privacidad</a></li>
+              <li><a href="#terminos">Términos de servicio</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-column-title">Contacto</h4>
+            <ul class="footer-list">
+              <li><a href="mailto:contacto@beautyai.com">contacto@beautyai.com</a></li>
+              <li><a href="tel:+573001234567">+57 300 123 4567</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © 2026 BeautyAI. Todos los derechos reservados.
+        </p>
+        <div class="footer-social">
+          <a href="#linkedin" aria-label="LinkedIn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"
+                fill="currentColor" />
+              <circle cx="4" cy="4" r="2" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+              <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="#twitter" aria-label="Twitter">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
